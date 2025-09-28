@@ -1,0 +1,9 @@
+crypto-price-tracker/
+├─ frontend/
+│  ├─ index.html
+│  ├─ styles.css
+│  └─ script.js
+├─ backend/
+│  ├─ package.json
+│  └─ server.js
+└─ README.md

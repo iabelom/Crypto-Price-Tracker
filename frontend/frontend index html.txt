@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Crypto Price Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Crypto Price Tracker</h1>
+    <div class="controls">
+      <input id="search" placeholder="Search coin (e.g. bitcoin)" />
+      <button id="searchBtn">Search</button>
+      <label class="switch">
+        <input id="darkToggle" type="checkbox" />
+        <span class="slider"></span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <section id="coinInfo" class="card hidden">
+      <div class="row">
+        <h2 id="coinName"></h2>
+        <div id="price"></div>
+      </div>
+      <div class="meta">
+        <div>24h: <span id="change"></span></div>
+        <div>Market cap: <span id="marketcap"></span></div>
+      </div>
+      <canvas id="spark" width="600" height="120"></canvas>
+    </section>
+
+    <section id="examples" class="card">
+      <h3>Popular coins</h3>
+      <div id="popular"></div>
+    </section>
+  </main>
+
+  <footer>Auto-refresh: <span id="interval">30</span>s</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
